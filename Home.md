@@ -25,4 +25,4 @@ Por último, es necesario implementar la comunicación entre los profesionales (
 
 # Historias de usuario.
 
-* Enlace a taiga: https://tree.taiga.io/project/qsarjp-proyectoarsw-starsoft/backlog
+* Enlace a [Taiga.](https://tree.taiga.io/project/qsarjp-proyectoarsw-starsoft/backlog)
