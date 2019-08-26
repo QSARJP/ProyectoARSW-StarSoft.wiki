@@ -1,4 +1,4 @@
-# Título (nombre del producto)
+# PsicoServicios
 
 # Integrantes
 * [Julian Benitez](https://github.com/julianbenitez99)
