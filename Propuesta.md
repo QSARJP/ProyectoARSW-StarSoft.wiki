@@ -5,7 +5,7 @@
 * [Luis Pizza](https://github.com/luis572)
 * [Juan Ospina](https://github.com/QSARJP)
 # Gif
-![](https://github.com/QSARJP/ProyectoARSW-StarSoft/blob/master/2019-09-0522-34-58.gif)
+![](https://github.com/QSARJP/ProyectoARSW-StarSoft/blob/master/2019-09-05-22-34-58.gif)
 
 # Resumen
 En la actualidad, es de vital importancia tener soporte en forma virtual, ya que desde las empresas de ventas de productos hasta los hospitales deben tener diferentes tipos de servicios vía web, debido a que existen emergencias las cuales puedan ser atendidas sin necesidad de requerir desplazamiento o una espera prolongada. Por lo cual en este proyecto se manejará una problemática descrita adelante donde tratará temas acerca de salud mental y como una aplicación web podría manejar de diferente forma emergencias o situaciones de alta importancia sin necesidad de grandes procesos. Además, se realizará por medio de Sistema de colaboración en tiempo real y diferentes desarrollos tecnológicos que serán aplicados gracias a los conocimientos de la materia Arquitectura de software con el fin de realizar de mejor manera la aplicación web.
