@@ -5,7 +5,7 @@
 * [Luis Pizza](https://github.com/luis572)
 * [Juan Ospina](https://github.com/QSARJP)
 # Gif
-![](https://github.com/QSARJP/ProyectoARSW-StarSoft/blob/master/2019-09-05-22-34-58.gif)
+![](https://github.com/QSARJP/ProyectoARSW-StarSoft/blob/master/recursos/media/2019-09-05-22-34-58.gif)
 
 # Resumen
 
