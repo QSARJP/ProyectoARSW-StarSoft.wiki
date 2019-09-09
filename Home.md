@@ -22,8 +22,15 @@ A continuación se prestara el modelo de componentes con el fin de ver cómo se 
 
 ![](https://github.com/QSARJP/ProyectoARSW-StarSoft/blob/master/recursos/media/modeloComponentes.png)
 
-El modo en que Synchdrive va generar ingresos, depende exclusivamente de las alianzas con las empresas de servicio de trasporte móviles. Ya que al ser un intermediario de servicios no se puede cobrar una suma exorbitante a los usuarios que estén registrados en la plataforma. Por lo cual se realizará diferentes negociaciones con cada una de las empresas para llegar un acuerdo en el número de servicios que se les brinde a usuarios desde nuestra plataforma y el valor que se podría llegar a tener.
+El modo en que Synchdrive va generar ingresos, depende exclusivamente de las alianzas con las empresas de servicio de trasporte móviles. Ya que al ser un intermediario de servicios no se puede cobrar una suma exorbitante a los usuarios que estén registrados en la plataforma. Por lo cual se realizará diferentes negociaciones con cada una de las empresas para llegar un acuerdo en el número de servicios que se les brinde a usuarios desde nuestra plataforma y el valor que se podría llegar a tener. También se les cobrara a las empresas que quieran tener prioridades con respecto a los servicios ya sean por posición de las ofertas o por búsqueda prioritaria.
+
+Una proyección sencilla en donde se cobra a cada una de las empresas que se presta el servicio 50 pesos por recorrido realizado mediante nuestra plataforma obtendremos la siguiente proyección,cabe resaltar que se tiene en cuenta el nuemro de usuarios por aplicación, por lo que se supone que uber es el que mas requiere servicios en el día con un total de 1000 y así sucesivamente hasta Didi con 350.
+
+![](https://github.com/QSARJP/ProyectoARSW-StarSoft/blob/master/recursos/media/proyeccion.png)
+
 Además de eso se podrá tener la opción de colocar anuncios en las páginas con el fin de dar soporte a la operación, claro está que no tiene como objetivo sobrecargar la aplicación, sino algo en donde no interfiera con la operación de los servicios de transporte. Ya que la principal fuente de monetización será el cobro por los servicios prestados a las empresas.
+
+Con respecto a las personas de la escuela solamente estarán en presencia de los anuncios en la app ya que el proyecto podrá beneficiar a todos los estudiantes de la escuela colombiana de ingeniería que están perjudicados por la movilidad en Bogotá.
 
 # Historias de usuario.
 
