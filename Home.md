@@ -4,8 +4,6 @@
 * [Julian Benitez](https://github.com/julianbenitez99)
 * [Luis Pizza](https://github.com/luis572)
 * [Juan Ospina](https://github.com/QSARJP)
-# Gif
-![](https://github.com/QSARJP/ProyectoARSW-StarSoft/blob/master/recursos/media/2019-09-05-22-34-58.gif)
 
 # Resumen
 Actualmente se ofrece una gran variedad de aplicaciones que proporcionan el servicio de transporte contactando a los pasajeros con los vehículos registrados en sus plataformas. Esto resulta beneficioso tanto para el conductor generando utilidades con su automóvil, como para el pasajero que pueden viajar a gusto. El problema radica en que la mayoría de los conductores y usuarios manejan dos o más de las aplicaciones móviles disponibles, les resulta tedioso tener que abrir y cerrar las aplicaciones, en el caso de los usuarios para comparar precios, servicios y solicitar diversos servicios, como para los conductores a la hora de buscar y aceptar los servicios. Tomando en cuenta esta problemática surgió Synchdrive una aplicación web en donde los diferentes usuarios podrán interactuar con las diferentes aplicaciones de transporte en las que estén registrados para poder así tomar la mejor decisión en cuanto al servicio que se requiera según el caso.
@@ -21,6 +19,9 @@ UBER, CABIFY, INDRIVE, DIDI: proporcionará información en tiempo real  de los 
 A continuación se prestara el modelo de componentes con el fin de ver cómo se comunica la aplicación con todos sus recursos:
 
 ![](https://github.com/QSARJP/ProyectoARSW-StarSoft/blob/master/recursos/media/modeloComponentes.png)
+
+Idea del diseño visual
+![](https://github.com/QSARJP/ProyectoARSW-StarSoft/blob/master/recursos/media/2019-09-05-22-34-58.gif)
 
 El modo en que Synchdrive va generar ingresos, depende exclusivamente de las alianzas con las empresas de servicio de trasporte móviles. Ya que al ser un intermediario de servicios no se puede cobrar una suma exorbitante a los usuarios que estén registrados en la plataforma. Por lo cual se realizará diferentes negociaciones con cada una de las empresas para llegar un acuerdo en el número de servicios que se les brinde a usuarios desde nuestra plataforma y el valor que se podría llegar a tener. También se les cobrara a las empresas que quieran tener prioridades con respecto a los servicios ya sean por posición de las ofertas o por búsqueda prioritaria.
 
